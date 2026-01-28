@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>DOM CSS</title>
+        <meta charset="=UTF-8">
+        <script>
+         function applyStyle(){
+            let box=document.getElementById("box");
+            // Manupulating CSS from JS
+            box.style.background="lightblue";
+            box.style.color="darkblue";
+            box.style.padding="20px";
+            box.style.fontWeight="bold";
+         }
+      </script><br>
+      <script>
+        function ApplyStyle(){
+       let div=document.getElementById("container");
+       // Manupulating CSS from JS
+       div.style.background="lightpink";
+       div.style.color="darkgreen";
+       div.style.padding="20px";
+       div.style.fontWeight="bolder";
+
+       
+        }
+      </script>
+    </head>
+    <body>
+        <h1 style="text-align: center; color:rgb(158, 88, 195)" >DOM Manupulation with CSS</h1><br>
+   <div id="box">This is a box.</div>
+   <br>
+   <button onclick="applyStyle()">Apply Style</button><br><br><br>
+
+   <div id="container">This is a div.</div>
+   <br>
+   <button onclick="ApplyStyle()">Apply style</button>
+    </body>
+
+</html>
